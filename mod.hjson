@@ -1,0 +1,11 @@
+name: "better-landing-pad"
+displayName: "Landing Pad with less water"
+author: "wasd243"
+description: ""
+subtitle: ""
+version: "2026-11-18"
+minGameVersion: 160
+hidden: false
+repo: "wasd243/better-landing-pad"
+iosCompatible: false
+
